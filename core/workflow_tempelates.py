@@ -5,7 +5,7 @@ from abc import ABC,abstractmethod
 from typing import Dict, List,Sequence,Tuple
 from ..exceptions import UnknownModelError
 from .model_spec import ModelSpec
-from .workflow import WorkflowGraph,WorkInstance,WorkflowNode
+from .workflow import WorkflowGraph,WorkflowInstance,WorkflowNode
 
 class TokenSampler:
     def __init__(self,rng:random.Random):

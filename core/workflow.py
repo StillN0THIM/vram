@@ -62,7 +62,7 @@ class WorkflowGraph:
         return order
 
 @dataclass(frozen=True)
-class WorkInstance:
+class WorkflowInstance:
     workflow_id:str
     template_name:str
     arrival_time:float
